@@ -1,5 +1,8 @@
 .DS_Store
-*
-!*/
-!*.* 
+# executables
+*.out
+a.out
 *.exe
+
+# object files
+*.o
