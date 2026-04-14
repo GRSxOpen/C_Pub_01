@@ -3,6 +3,6 @@
 *.out
 a.out
 *.exe
-
+.vscode/
 # object files
 *.o
