@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-#define Max 1000
+#define Max 100
 int main ()
 {
 	int t,n,i,j,k,s1=0,s2=0,J,K;
